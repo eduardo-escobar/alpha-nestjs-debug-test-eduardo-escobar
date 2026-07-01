@@ -69,3 +69,4 @@ Para probar el 404 consulta un id que no exista, y para probar el 400 envía dat
 - Agregué "types": ["node"] y desactivé strictPropertyInitialization en el tsconfig para resolver los errores de TypeScript.
 - Agregué un docker-compose para contenerizar el proyecto y poder levantarlo con un solo comando.
 - Agregué archivos de barril (index.ts) en los DTOs para agrupar los imports y evitar la sobrecarga de importaciones.
+- Añadí un archivo .nvmrc con la versión de Node (20) para dejar clara la versión usada en el proyecto.
