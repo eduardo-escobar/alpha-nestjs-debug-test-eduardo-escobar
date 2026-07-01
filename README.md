@@ -27,6 +27,8 @@ Versiones de Node compatibles: 18, 20 o 22 (recomendado 20 LTS).
 
 ## Cómo probar los endpoints
 
+Se debe clonar el .env.template a un archivo .env para las variables globales a utilizar en el proyecto
+
 Puedes usar Postman o curl:
 
 GET http://localhost:3000/projects
